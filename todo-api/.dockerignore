@@ -1,0 +1,33 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.instance/
+
+# Node
+frontend/node_modules/
+frontend/.env
+frontend/.env.local
+
+# Build artifacts
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+
+# Git
+.git/
+.gitignore
+
+# Docker
+.dockerignore
+
+# k8s
+k8s/
+
+# Misc
+*.md
+*.log
+.DS_Store
